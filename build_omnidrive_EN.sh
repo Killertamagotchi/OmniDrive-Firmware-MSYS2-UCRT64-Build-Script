@@ -5,7 +5,6 @@ trap 'echo ""; read -n 1 -s -r -p "Script finished. Press any key to close..."' 
 # CONFIGURATION
 # ==============================================================================
 # Replace the placeholder below with your direct download URL to the "stock_firmware.tar.gz" archive:
-# Example: FIRMWARE_ARCHIVE_URL="https://my-download-url.xyz/stock_firmware.tar.gz"
 FIRMWARE_ARCHIVE_URL="INSERT_YOUR_DOWNLOAD_URL_HERE"
 # ==============================================================================
 
@@ -22,8 +21,8 @@ fi
 
 echo "=== 2. Checking, installing, and updating packages ==="
 PACKAGES=(
-    "git"
-    "curl"
+    "mingw-w64-ucrt-x86_64-git"
+    "mingw-w64-ucrt-x86_64-curl"
     "tar"
     "mingw-w64-ucrt-x86_64-gcc"
     "mingw-w64-ucrt-x86_64-cmake"
