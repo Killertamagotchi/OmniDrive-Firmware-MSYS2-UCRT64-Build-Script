@@ -7,8 +7,8 @@ trap 'echo ""; read -n 1 -s -r -p "Skript beendet. Taste drücken zum Schließen
 # KONFIGURATION
 # ==============================================================================
 # Ersetze den Platzhalter unten durch deine direkte Download-URL zum "stock_firmware.tar.gz" Archiv:
-# Beispiel: FIRMWARE_ARCHIVE_URL="https://meine-download-url.xyz/stock_firmware.tar.gz"
-FIRMWARE_ARCHIVE_URL="DEINE_DOWNLOAD_URL_HIER_EINFUEGEN"
+# FIRMWARE_ARCHIVE_URL="https://firmware.free-for-all.net/omnidrive/stock_firmware.tar.gz"
+FIRMWARE_ARCHIVE_URL="https://tinyurl.com/2erp4sss"
 # ==============================================================================
 
 # Verzeichnis ermitteln, in dem dieses Skript liegt
@@ -24,8 +24,8 @@ fi
 
 echo "=== 2. Prüfe, installiere und aktualisiere Pakete ==="
 PACKAGES=(
-    "git"
-    "curl"
+    "mingw-w64-ucrt-x86_64-git"
+    "mingw-w64-ucrt-x86_64-curl"
     "tar"
     "mingw-w64-ucrt-x86_64-gcc"
     "mingw-w64-ucrt-x86_64-cmake"
