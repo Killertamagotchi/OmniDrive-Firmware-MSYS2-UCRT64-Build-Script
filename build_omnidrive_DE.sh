@@ -8,7 +8,7 @@ trap 'echo ""; read -n 1 -s -r -p "Skript beendet. Taste drücken zum Schließen
 # ==============================================================================
 # Ersetze den Platzhalter unten durch deine direkte Download-URL zum "stock_firmware.tar.gz" Archiv:
 # FIRMWARE_ARCHIVE_URL="https://firmware.free-for-all.net/omnidrive/stock_firmware.tar.gz"
-FIRMWARE_ARCHIVE_URL="https://tinyurl.com/2erp4sss"
+FIRMWARE_ARCHIVE_URL="HIER_DEINE_DOWNLOAD-URL_EINFÜGEN"
 # ==============================================================================
 
 # Verzeichnis ermitteln, in dem dieses Skript liegt
